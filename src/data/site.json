@@ -1,0 +1,100 @@
+{
+  "company": {
+    "name": "Speech Law LLC",
+    "tagline": "Ohio's First Amendment Law Firm",
+    "description": "Our democracy can't work if we can't talk about it. Speech Law LLC is the only law firm in Ohio focused exclusively on protecting your right to ask questions, demand answers and speak out when you see abuse of power. Founded by Brian D. Bardwell, a journalist turned attorney, the firm represents journalists and citizen activists seeking access to government records and meetings. The firm also represents clients who have been arrested for exercising their First Amendment rights, fired for blowing the whistle, and sued for telling the truth.",
+    "phone": "216-912-2195",
+    "email": "inbox@speech.law",
+    "address": "4403 Saint Clair Avenue, Suite 400, Cleveland, OH 44103",
+    "hours": null
+  },
+  "branding": {
+    "logo": null,
+    "primaryColor": "#1e3a5f",
+    "secondaryColor": null
+  },
+  "hero": {
+    "headline": "Ohio's First Amendment Law Firm",
+    "subheadline": "Protecting your right to ask questions, demand answers and speak out when you see abuse of power",
+    "cta": {
+      "label": "Contact Us",
+      "href": "/contact"
+    },
+    "secondaryCta": null,
+    "backgroundImage": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1920&h=1080&fit=crop&q=80",
+    "imageOpacity": 35
+  },
+  "sections": {
+    "about": {
+      "headline": "About Us",
+      "content": "Our democracy can't work if we can't talk about it. Speech Law LLC is the only law firm in Ohio focused exclusively on protecting your right to ask questions, demand answers and speak out when you see abuse of power. Founded by Brian D. Bardwell, a journalist turned attorney, the firm represents journalists and citizen activists seeking access to government records and meetings. The firm also represents clients who have been arrested for exercising their First Amendment rights, fired for blowing the whistle, and sued for telling the truth.",
+      "image": "https://plus.unsplash.com/premium_photo-1661328082931-6ff99534f69f?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8bGF3JTIwb2ZmaWNlJTIwaW50ZXJpb3IlMjBwcm9mZXNzaW9uYWx8ZW58MHwwfHx8MTc2OTEwNzkzN3ww&ixlib=rb-4.1.0&q=85",
+      "values": [
+        {
+          "title": "First Amendment Focus",
+          "description": "Ohio's only law firm focused exclusively on First Amendment rights"
+        },
+        {
+          "title": "Journalist Background",
+          "description": "Founded by a journalist turned attorney who understands media law"
+        },
+        {
+          "title": "Government Transparency",
+          "description": "Helping citizens access government records and meetings"
+        }
+      ]
+    },
+    "services": {
+      "headline": "Practice Areas"
+    },
+    "team": {
+      "headline": "Our Attorneys"
+    },
+    "testimonials": {
+      "headline": "What Our Clients Say"
+    },
+    "contact": {
+      "headline": "Contact Us"
+    }
+  },
+  "navigation": {
+    "items": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About Us",
+        "href": "/contact"
+      },
+      {
+        "label": "Practice Areas",
+        "href": "/contact"
+      },
+      {
+        "label": "Blog",
+        "href": "/contact"
+      },
+      {
+        "label": "Contact Us",
+        "href": "/contact"
+      }
+    ],
+    "ctaButton": {
+      "label": "Contact Us",
+      "href": "/contact"
+    }
+  },
+  "footer": {
+    "copyright": "© 2024 Speech Law LLC. All rights reserved.",
+    "socialLinks": {
+      "facebook": null
+    }
+  },
+  "seo": {
+    "title": "Speech Law LLC – Ohio's First Amendment Law Firm",
+    "description": null
+  },
+  "theme": "dark",
+  "vibe": "corporate"
+}
